@@ -4,8 +4,6 @@
 
 To create two specific classes — `Beans` and `Mango`. Then, create a **generic function** that can accept any object and determine its **type** (Fruit or Vegetable) and **color**, using polymorphism.
 
----
-
 ## 🧠 ALGORITHM
 
 1. **Create Class `Beans`**:
@@ -23,10 +21,39 @@ To create two specific classes — `Beans` and `Mango`. Then, create a **generic
    - Instantiate `Beans` and `Mango`.
    - Pass them to `func()` and execute the program.
 
----
-
 ## 💻 Program
+```py
+class Beans:
+    def type(self):
+        print("Vegetable")
+
+    def color(self):
+        print("Green")
+
+class Mango:
+    def type(self):
+        print("Fruit")
+
+    def color(self):
+        print("Yellow")
+
+def func(obj):
+    obj.type()
+    obj.color()
+
+b = Beans()
+m = Mango()
+func(b)
+func(m)
+```
 
 ## Output
+```
+Vegetable
+Green
+Fruit
+Yellow
+```
 
 ## Result
+Thus the Python program demonstrating polymorphism with `Beans`, `Mango`, and `func()` was executed successfully and the output was verified.
